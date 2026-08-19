@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenangan Abadi Kelas Kita</title>
+    <!-- FontAwesome Icon & Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Hubungkan ke file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HERO HEADER -->
+    <header class="hero">
+        <span class="badge-class"><i class="fa-solid fa-graduation-cap"></i> Kenangan Angkatan</span>
+        <h1>Galeri Kenangan Kelas Kita</h1>
+        <p>Setiap momen adalah cerita, setiap foto menyimpan tawa, dan setiap video mengabadikan kisah kebersamaan kita.</p>
+        
+        <div class="stats-bar">
+            <div class="stat-item">
+                <h3 id="count-photo">15</h3>
+                <p>Momen Foto</p>
+            </div>
+            <div class="stat-item">
+                <h3 id="count-video">4</h3>
+                <p>Dokumentasi Video</p>
+            </div>
+            <div class="stat-item">
+                <h3>1</h3>
+                <p>Keluarga Besar</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <div class="container">
+        <!-- CONTROLS & FILTER -->
+        <div class="controls-wrapper">
+            <div class="filter-buttons">
+                <button class="btn-filter active" onclick="filterGallery('all')">Semua Media</button>
+                <button class="btn-filter" onclick="filterGallery('foto')"><i class="fa-regular fa-image"></i> Foto (15)</button>
+                <button class="btn-filter" onclick="filterGallery('video')"><i class="fa-solid fa-film"></i> Video (4)</button>
+            </div>
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" onkeyup="searchGallery()" placeholder="Cari kenangan...">
+            </div>
+        </div>
+
+        <!-- GALLERY GRID -->
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Isi galeri akan dimuat oleh JavaScript -->
+        </div>
+    </div>
+
+    <!-- LIGHTBOX / POPUP MODAL -->
+    <div class="modal" id="lightboxModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-media-container" id="modalMedia">
+                <!-- Media Tampilan Penuh -->
+            </div>
+            <div class="modal-info">
+                <h3 class="modal-title" id="modalTitle">Judul Kenangan</h3>
+                <p class="modal-desc" id="modalDesc">Deskripsi detail kenangan...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Dibuat dengan rasa rindu & bangga untuk <strong>Keluarga Besar Kelas 9i </strong></p>
+        <p style="font-size: 0.8rem; margin-top: 8px;">&copy; 2026 Kenangan Abadi. Semua Hak Dilindungi.</p>
+    </footer>
+
+    <!-- Hubungkan ke file JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
