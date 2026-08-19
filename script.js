@@ -130,7 +130,7 @@ const memoryData = [
         title: 'Foto',
         date: '2 June 2026',
         desc: 'foto',
-        src: 'assets/img10.jpg',
+        src: 'assets/g1.jpg',
         likes: 19
     },
     {
@@ -139,7 +139,7 @@ const memoryData = [
         title: 'Foto',
         date: '2 June 2026',
         desc: 'foto',
-        src: 'assets/g1.jpg',
+        src: 'assets/g2.jpg',
         likes: 41
     },
     {
@@ -148,7 +148,7 @@ const memoryData = [
         title: 'Foto',
         date: '2 June 2026',
         desc: 'foto',
-        src: 'assets/g2.jpg',
+        src: 'assets/g3.jpg',
         likes: 24
     },
     {
@@ -157,7 +157,7 @@ const memoryData = [
         title: 'Foto',
         date: '2 June 2026',
         desc: 'foto',
-        src: 'assets/g3.jpg',
+        src: 'assets/g4.jpg',
         likes: 63
     },
     {
@@ -166,7 +166,7 @@ const memoryData = [
         title: 'Foto',
         date: '2 June 2026',
         desc: 'foto',
-        src: 'assets/g4.jpg',
+        src: 'assets/img14.jpg',
         likes: 48
     },
     {
@@ -175,7 +175,7 @@ const memoryData = [
         title: 'Foto',
         date: '2 June 2026',
         desc: 'foto',
-        src: 'assets/img14.jpg',
+        src: 'assets/img15.jpg',
         likes: 75
     }
 ];
